@@ -1,0 +1,8 @@
+make clean
+@"
+prog
+prog.exe
+*.hi
+*.o
+.ghc.environment.*
+"@ | Out-File -FilePath .gitignore -Encoding utf8
